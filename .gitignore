@@ -1,0 +1,24 @@
+# Only the files named here are tracked. Passwords, camera backups and built
+# apps (the .apk holds the passwords) stay out.
+*
+!.gitignore
+!README.md
+!LICENSE
+!AGENTS.md
+!60-sony-camera.rules
+!*.py
+!testapp/
+!testapp/AndroidManifest.xml
+!testapp/build.sh
+!testapp/src/
+!testapp/src/**
+!testapp/stubs/
+!testapp/stubs/**
+!docs/
+!docs/**
+!tests/
+!tests/**
+!.github/
+!.github/**
+__pycache__/
+/fwtool.py
